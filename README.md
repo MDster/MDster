@@ -88,7 +88,9 @@ codex plugin add mdster@mdster
 
 **Cursor**: [add the MDster MCP server](https://cursor.com/install-mcp?name=mdster&config=eyJ1cmwiOiJodHRwczovL21kc3Rlci5jb20vbWNwIn0=).
 
-**Claude (claude.ai and Claude Desktop) and ChatGPT**: install MDster from the assistant's directory, or add a custom connector with the URL `https://mdster.com/mcp`. Step-by-step guides: [Claude](https://mdster.com/ai-assistants/claude) · [ChatGPT](https://mdster.com/ai-assistants/chatgpt).
+**ChatGPT**: [get MDster in the ChatGPT app directory](https://chatgpt.com/plugins/plugin_asdk_app_6afb0d8386f081919c754be19e21a124).
+
+**Claude (claude.ai and Claude Desktop)**: install MDster from the connector directory, or add a custom connector with the URL `https://mdster.com/mcp`. Step-by-step guides: [Claude](https://mdster.com/ai-assistants/claude) · [ChatGPT](https://mdster.com/ai-assistants/chatgpt).
 
 **Skills only** (any assistant that reads Agent Skills):
 
