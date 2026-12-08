@@ -1,7 +1,7 @@
 {
     "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
     "name": "mdster",
-    "version": "1.1.4",
+    "version": "1.1.5",
     "description": "Practise MDster medical exam questions (MCQ, SAQ and SOE cases) with marking, explanations and progress from your MDster account.",
     "author": {
         "name": "Anesthesia Zone, LLC",
@@ -44,9 +44,7 @@
                     "Give me today's daily questions."
                 ],
                 "brandColor": "#1E528B",
-                "brandColorDark": "#82BDBA",
-                "composerIcon": "./assets/icon.png",
-                "logo": "./assets/icon.png"
+                "brandColorDark": "#82BDBA"
             },
             "review": {
                 "demo_recording_url": "https://youtu.be/9s1qIwN6_oE",
@@ -101,7 +99,7 @@
                 }
             },
             "publication": {
-                "release_notes": "1.1.4: Internal server routing update. No change to the tools or their results."
+                "release_notes": "1.1.5: Packaging update for the Claude plugin directory. No change to the tools or their results."
             }
         }
     }

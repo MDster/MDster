@@ -150,4 +150,4 @@ Details: [Privacy Policy](https://mdster.com/privacy) (section 6.1) · [Terms of
 
 ## License
 
-The plugin files in this repository (manifests and skills) are released under the [MIT License](LICENSE). MDster's questions, answers, explanations and other content are not part of this repository and remain the property of Anesthesia Zone, LLC (d/b/a MDster); they are available only through your MDster account under the [Terms of Service](https://mdster.com/terms).
+The plugin files in this repository (manifests and skills) are released under the [MIT License](LICENSE.md). MDster's questions, answers, explanations and other content are not part of this repository and remain the property of Anesthesia Zone, LLC (d/b/a MDster); they are available only through your MDster account under the [Terms of Service](https://mdster.com/terms).

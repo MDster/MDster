@@ -1,6 +1,6 @@
 {
     "name": "mdster",
-    "version": "1.1.4",
+    "version": "1.1.5",
     "description": "Practise MDster medical exam questions (MCQ, SAQ and SOE cases) with Claude, with marking, explanations and progress from your MDster account.",
     "author": {
         "name": "MDster",
@@ -11,7 +11,6 @@
     "supportUrl": "https://mdster.com/contact",
     "termsOfServiceUrl": "https://mdster.com/terms",
     "privacyPolicyUrl": "https://mdster.com/privacy",
-    "icon": "./.claude-plugin/icon.png",
     "license": "MIT",
     "repository": "https://github.com/MDster/MDster",
     "keywords": [
